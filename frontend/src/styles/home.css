@@ -1,0 +1,147 @@
+.kogn-home {
+  --home-navy: #091d2b;
+  --home-teal: #197d79;
+  --home-mist: #abd7d0;
+  --home-white: #f4f8f7;
+  --home-gold: #e8b969;
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  background: #fff;
+  color: var(--home-navy);
+  font-family: Inter, sans-serif;
+}
+.kogn-home :is(a, button, input):focus-visible { outline: 3px solid var(--home-gold); outline-offset: 4px; }
+.kogn-home button { font-family: inherit; cursor: pointer; }
+.kogn-home :is(h1,h2,h3) { color: var(--home-navy); font-family: Inter, sans-serif; }
+.kogn-container { width: min(86%,82rem); margin-inline: auto; }
+.kogn-stage {
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background: #fff;
+}
+.kogn-helix-art,.kogn-stage::after { position: absolute; inset: 0; }
+.kogn-helix-art {
+  z-index: 1;
+  background: var(--poster) center/cover no-repeat;
+  opacity: .94;
+  transform-origin: center;
+  will-change: transform;
+}
+.kogn-stage::after {
+  content: "";
+  z-index: 2;
+  background: linear-gradient(90deg,#fff 0%,#fff 27%,#fffffff2 49%,#ffffffa8 71%,transparent 100%),
+    linear-gradient(0deg,#fff,transparent 48%);
+}
+.kogn-header {
+  position: absolute;
+  z-index: 5;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: #fffffff0;
+  border-bottom: 1px solid #1433441c;
+  backdrop-filter: blur(10px);
+}
+.kogn-header-inner { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; min-height: 5.7rem; }
+.kogn-home .brand-lockup,.kogn-home .brand-lockup:hover { color: var(--home-navy); }
+.kogn-brand { --brand-mark-size: 2.9rem; --brand-word-size: 2.1rem; }
+.kogn-nav { display: flex; align-items: center; gap: clamp(2rem,5vw,5rem); margin-left: auto; margin-right: auto; }
+.kogn-nav a { color: var(--home-navy); text-decoration: none; font-size: .96rem; font-weight: 500; }
+.kogn-nav a:hover { color: var(--home-teal); }
+.kogn-home .kogn-primary {
+  border: 1px solid var(--home-gold);
+  border-radius: 999px;
+  background: var(--home-gold);
+  color: var(--home-navy);
+  padding: .9rem 1.5rem;
+  font-size: .93rem;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: background .2s,transform .2s;
+}
+.kogn-home .kogn-primary:hover { background: #ffd18a; transform: translateY(-2px); }
+.kogn-home .kogn-nav-action { padding: .76rem 1.35rem; }
+.kogn-progress { position: fixed; z-index: 5; right: 2%; top: 50%; transform: translateY(-50%); display: grid; gap: .3rem; }
+.kogn-progress a { width: 2px; height: 3.6rem; background: #14334454; transition: background .25s,width .25s; }
+.kogn-progress a.is-active { width: 3px; background: var(--home-gold); }
+.kogn-scenes { position: relative; }
+.kogn-scene { min-height: 100svh; display: flex; align-items: center; padding-block: 7.8rem 5rem; scroll-margin-top: 0; }
+.kogn-motion-ready .kogn-scene:not(.is-visible) > .kogn-container { opacity: 0; transform: translateY(30px); }
+.kogn-scene > .kogn-container { opacity: 1; transform: translateY(0); transition: opacity .8s ease, transform .8s ease; }
+.kogn-scene--opening { align-items: end; padding-bottom: clamp(6rem,11vh,9rem); }
+.kogn-scene-copy { position: relative; z-index: 1; }
+.kogn-scene-copy::before { content: ""; position: absolute; z-index: -1; inset: -3rem -4rem; pointer-events: none; background: radial-gradient(ellipse at 32% 48%,#fff 23%,#ffffffed 51%,transparent 80%); }
+.kogn-eyebrow { color: var(--home-teal); font-size: .76rem; font-weight: 750; letter-spacing: .17em; text-transform: uppercase; }
+.kogn-home h1 { max-width: 11ch; font-size: clamp(4.3rem,7.8vw,8.2rem); line-height: .98; font-weight: 550; letter-spacing: -.077em; margin-top: 1.25rem; }
+.kogn-home h1 span { display: block; }
+.kogn-home h2 { font-size: clamp(2.6rem,5.2vw,5.3rem); line-height: 1.07; font-weight: 570; letter-spacing: -.065em; }
+.kogn-home h3 { font-size: 1.16rem; line-height: 1.25; font-weight: 650; letter-spacing: -.035em; }
+.kogn-lede { max-width: 43ch; color: #375464; font-size: clamp(1.04rem,1.45vw,1.35rem); line-height: 1.7; margin-top: 1.55rem; }
+.kogn-text-link { display: inline-block; width: fit-content; color: var(--home-navy); font-size: 1rem; font-weight: 550; text-decoration: underline; text-decoration-color: var(--home-gold); text-underline-offset: .45rem; margin-top: 2.1rem; }
+.kogn-text-link:hover { color: var(--home-teal); }
+.kogn-scene--clinical .kogn-scene-copy { margin-left: auto; max-width: 36rem; }
+.kogn-scene--clinical h2 { margin-top: 1.15rem; }
+.kogn-project-note { max-width: 43ch; margin-top: 1.65rem; padding-left: 1.1rem; border-left: 2px solid var(--home-teal); color: #375464; font-size: .96rem; line-height: 1.65; }
+.kogn-project-note p + p { margin-top: .65rem; }
+.kogn-inputs { display: grid; gap: .35rem; margin-top: 1.3rem; max-width: 40ch; color: #375464; font-size: .91rem; line-height: 1.55; }
+.kogn-inputs strong { color: var(--home-navy); }
+.kogn-scene--workflow { align-items: center; }
+.kogn-scene--workflow h2 { max-width: 13ch; margin-top: 1.2rem; }
+.kogn-workflow-intro { max-width: 40ch; margin-top: 1rem; color: #375464; font-size: 1.04rem; line-height: 1.6; }
+.kogn-workflow-foot { max-width: 62ch; margin-top: 1.5rem; color: #375464; font-size: .95rem; line-height: 1.6; }
+.kogn-panels { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 1rem; margin-top: 3rem; }
+.kogn-panels article { min-height: 13rem; padding: 1.5rem; background: #fffffff0; border: 1px solid #14334424; border-radius: .8rem; backdrop-filter: blur(12px); box-shadow: 0 .6rem 2rem #1433440c; }
+.kogn-panels .kogn-eyebrow { margin-bottom: 1.5rem; font-size: .67rem; }
+.kogn-panels article > p:last-child { color: #375464; font-size: .87rem; line-height: 1.6; margin-top: .7rem; }
+.kogn-scene--access { align-items: end; }
+.kogn-access-inner { display: flex; justify-content: space-between; align-items: end; gap: 3rem; }
+.kogn-access-inner h2 { max-width: 12ch; margin-top: 1.1rem; }
+.kogn-access-form { display: flex; align-items: center; gap: .4rem; width: min(100%,31rem); padding: .35rem; border: 1px solid #14334438; border-radius: 999px; background: #ffffffed; backdrop-filter: blur(12px); }
+.kogn-access-form input { flex: 1; width: 0; min-width: 0; border: 0; background: transparent; color: var(--home-navy); font: inherit; padding-inline: 1rem; outline: 0; }
+.kogn-access-form input::placeholder { color: #627b84; }
+.kogn-about { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1.5rem; margin-top: clamp(3rem,7vh,5rem); padding-top: 1.6rem; border-top: 1px solid #1433442e; }
+.kogn-about strong { color: var(--home-teal); font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; }
+.kogn-about p { max-width: 30ch; margin-top: .55rem; color: #375464; font-size: .94rem; line-height: 1.6; }
+.kogn-footer { display: flex; align-items: center; justify-content: space-between; gap: 2rem; padding-block: 2rem; margin-top: clamp(5rem,14vh,10rem); border-top: 1px solid #1433442e; color: #375464; font-size: .84rem; }
+.kogn-footer > div p { margin-top: .55rem; }
+.kogn-footer small { white-space: nowrap; }
+@media (max-width: 1000px) {
+  .kogn-panels { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .kogn-access-inner { align-items: start; flex-direction: column; }
+  .kogn-scene--clinical .kogn-scene-copy { margin-inline: auto; }
+}
+@media (max-width: 700px) {
+  .kogn-container { width: min(90%,82rem); }
+  .kogn-header-inner { min-height: 4.8rem; }
+  .kogn-nav { display: none; }
+  .kogn-progress { right: 1.5rem; }
+  .kogn-progress a { height: 2.5rem; }
+  .kogn-stage::after { background: linear-gradient(0deg,#fff,transparent 78%),linear-gradient(90deg,#fff 0%,#fffffff8 45%,#ffffffdb 78%,transparent); }
+  .kogn-scene-copy::before { inset: -2rem -1.5rem; background: linear-gradient(90deg,#fffffff2,#ffffffcf 68%,transparent); }
+  .kogn-scene { padding-block: 7rem 4rem; }
+  .kogn-scene--opening { align-items: center; }
+  .kogn-home h1 { font-size: clamp(3.1rem,10.5vw,5rem); }
+  .kogn-home h2 { font-size: clamp(2.65rem,9vw,4.3rem); }
+  .kogn-lede { max-width: 34ch; }
+  .kogn-panels { gap: .7rem; }
+  .kogn-panels article { min-height: 11rem; padding: 1.1rem; }
+  .kogn-footer { align-items: start; flex-direction: column; }
+  .kogn-about { grid-template-columns: 1fr; gap: 1.4rem; }
+}
+@media (max-width: 480px) {
+  .kogn-brand { --brand-mark-size: 2.3rem; --brand-word-size: 1.65rem; }
+  .kogn-home .kogn-nav-action { padding: .7rem .9rem; font-size: .78rem; }
+  .kogn-home h1 { font-size: clamp(2.85rem,10.4vw,3.8rem); }
+  .kogn-panels { grid-template-columns: 1fr 1fr; }
+  .kogn-panels article { min-height: 10rem; }
+  .kogn-panels article > p:last-child { font-size: .875rem; }
+  .kogn-access-form { align-items: stretch; flex-direction: column; border-radius: 1rem; }
+  .kogn-access-form input { width: 100%; min-height: 2.8rem; }
+}
+@media (prefers-reduced-motion: no-preference) { html:has(.kogn-home) { scroll-behavior: smooth; } }
+@media (prefers-reduced-motion: reduce) { .kogn-helix-art { transform: none !important; will-change: auto; } .kogn-scene > .kogn-container { transition: none; } }

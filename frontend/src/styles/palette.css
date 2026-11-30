@@ -1,0 +1,11 @@
+/* Shared KoGN colors for the public site and later clinical screens. */
+:root {
+  --kogn-navy: #143344;
+  --kogn-teal: #087e83;
+  --kogn-teal-hover: #06676b;
+  --kogn-mist: #dff3f1;
+  --kogn-surface: #f6fbfa;
+  --kogn-white: #ffffff;
+  --kogn-text-muted: #4b6571;
+  --kogn-border: #cfe4e3;
+}
