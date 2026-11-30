@@ -1,0 +1,16 @@
+{
+  "nav": {
+    "brand": "KoGN",
+    "brandSub": "Knowledge of Genome Based Nurturing",
+    "links": [
+      { "label": "Clinical use", "href": "#clinical-use" },
+      { "label": "Workflow", "href": "#how-it-works" }
+    ]
+  },
+  "features": [
+    { "label": "Intake", "title": "Routine measurements", "text": "Enter clinical values or extract them from a PDF or image report to assist data entry." },
+    { "label": "Assessment", "title": "A patient risk profile", "text": "Review an estimated cardiometabolic risk and an inferred PRS proxy in one place." },
+    { "label": "Interpretation", "title": "Factors behind the score", "text": "See the measurements that contributed most to the screening estimate." },
+    { "label": "Follow-up", "title": "Assessment history", "text": "Return to saved results and export a report for clinical review." }
+  ]
+}
