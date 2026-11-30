@@ -40,7 +40,7 @@ python3.12 -m venv venv
 source venv/bin/activate
 pip install -r backend/requirements-dev.txt
 cd frontend && npm ci && cd ..
-./run.sh
+bash run.sh
 ```
 
 Open [http://127.0.0.1:5173](http://127.0.0.1:5173). The API will stop if MongoDB is unavailable, preventing clinic records from silently switching storage locations. For a separately hosted frontend, set `VITE_API_URL` to the public API origin when building the frontend and set `CORS_ORIGINS` to the exact frontend origin on the API.
