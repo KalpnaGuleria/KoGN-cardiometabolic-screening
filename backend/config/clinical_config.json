@@ -1,0 +1,48 @@
+{
+  "clip_bounds": {
+    "Age": [18.0, 90.0],
+    "BMI": [13.0, 60.0],
+    "Waist_Circumference": [50.0, 160.0],
+    "Systolic_BP": [70.0, 250.0],
+    "Diastolic_BP": [40.0, 130.0]
+  },
+  "gwas_betas_raw": {
+    "Systolic_BP": 0.032,
+    "Diastolic_BP": 0.024,
+    "BMI": 0.048,
+    "Waist_Circumference": 0.014
+  },
+  "gwas_attenuation": 0.80,
+  "required_inputs": [
+    "Age",
+    "Sex",
+    "BMI",
+    "Waist_Circumference",
+    "Systolic_BP",
+    "Diastolic_BP"
+  ],
+  "disallowed_inputs": [
+    "Diabetes",
+    "Abdominal_Obesity",
+    "Dyslipidemia"
+  ],
+  "lab_reference_ranges": {
+    "Fasting_Glucose": { "min": 70, "max": 100, "unit": "mg/dL" },
+    "HbA1c": { "min": 4.0, "max": 5.7, "unit": "%" },
+    "Total_Cholesterol": { "max": 200, "unit": "mg/dL" },
+    "LDL": { "max": 100, "unit": "mg/dL" },
+    "HDL_Male": { "min": 40, "unit": "mg/dL" },
+    "HDL_Female": { "min": 50, "unit": "mg/dL" },
+    "Triglycerides": { "max": 150, "unit": "mg/dL" },
+    "hs_CRP": { "max": 1.0, "unit": "mg/L" }
+  },
+  "disclaimers": {
+    "app": "This is a clinical screening tool and is not intended to provide a medical diagnosis.",
+    "prs": "Predicted PRS (Polygenic Risk Score) is an inferred genomic risk proxy derived from standard clinical trait profiles using GWAS effect weights; it does not replace direct genomic array testing.",
+    "lab_flags": "Rule-based lab observations extracted from uploaded reports; not used by the ML risk model."
+  },
+  "terminology": {
+    "title": "Cardiometabolic Risk Profile",
+    "prs_name": "Predicted PRS"
+  }
+}
