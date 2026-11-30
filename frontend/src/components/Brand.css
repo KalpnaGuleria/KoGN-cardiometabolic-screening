@@ -1,0 +1,7 @@
+.brand-lockup { display: inline-flex; align-items: center; gap: .65rem; width: fit-content; border: 0; padding: 0; background: transparent; color: var(--kogn-navy); text-align: left; text-decoration: none; cursor: pointer; }
+.brand-lockup:hover { color: var(--kogn-navy); }
+.brand-lockup__mark { display: block; flex: 0 0 auto; width: var(--brand-mark-size, 2.5rem); height: var(--brand-mark-size, 2.5rem); }
+.brand-lockup__copy { display: flex; flex-direction: column; min-width: 0; }
+.brand-lockup__copy strong { font-family: Outfit, sans-serif; font-size: var(--brand-word-size, 1.9rem); line-height: 1.05; letter-spacing: -.055em; font-weight: 700; }
+.brand-lockup__copy small { margin-top: .18rem; color: var(--kogn-text-muted); font-size: .67rem; font-weight: 600; line-height: 1.25; letter-spacing: 0; }
+.brand-lockup:focus-visible { outline: 3px solid var(--kogn-teal); outline-offset: 4px; border-radius: .3rem; }
