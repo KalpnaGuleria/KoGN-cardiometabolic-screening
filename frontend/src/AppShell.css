@@ -1,0 +1,3 @@
+.app-root { display: flex; flex-direction: column; min-height: 100vh; }
+.app-main { flex: 1; min-width: 0; }
+.app-workspace-footer { padding: 1.15rem 1.5rem; border-top: 1px solid var(--kogn-border); background: #fff; color: var(--kogn-text-muted); text-align: center; font-size: .78rem; }
