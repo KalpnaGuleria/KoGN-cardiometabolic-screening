@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="KoGN helix mark">
+  <circle cx="32" cy="32" r="31" fill="#DFF3F1"/>
+  <path d="M22 12c0 10 20 11 20 20S22 42 22 52" fill="none" stroke="#087E83" stroke-width="4" stroke-linecap="round"/>
+  <path d="M42 12c0 10-20 11-20 20s20 10 20 20" fill="none" stroke="#143344" stroke-width="4" stroke-linecap="round"/>
+  <path d="M25 20h14M25 44h14" fill="none" stroke="#087E83" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="32" cy="32" r="2.3" fill="#087E83"/>
+</svg>
