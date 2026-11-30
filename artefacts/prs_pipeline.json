@@ -1,0 +1,29 @@
+{
+  "trait_cols": [
+    "Systolic_BP",
+    "Diastolic_BP",
+    "BMI",
+    "Waist_Circumference"
+  ],
+  "betas_attenuated": {
+    "Systolic_BP": 0.0256,
+    "Diastolic_BP": 0.019200000000000002,
+    "BMI": 0.038400000000000004,
+    "Waist_Circumference": 0.011200000000000002
+  },
+  "attenuation": 0.8,
+  "sources": {
+    "Systolic_BP": "Evangelou et al. 2018, Nat Genet (GCST006624)",
+    "Diastolic_BP": "Evangelou et al. 2018, Nat Genet (GCST006624)",
+    "BMI": "Khera et al. 2019, Cell (GCST007759)",
+    "Waist_Circumference": "GWAS Catalog + CARRS Study"
+  },
+  "mu_train": 6.661338147750939e-18,
+  "sigma_train": 0.06748823459562586,
+  "percentile_bounds_train": {
+    "P20": -0.797354004172107,
+    "P40": -0.3128606629197345,
+    "P60": 0.08342315454268671,
+    "P80": 0.8615741141309845
+  }
+}

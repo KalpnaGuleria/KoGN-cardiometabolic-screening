@@ -1,0 +1,20 @@
+{
+  "final_features": [
+    "Age",
+    "Sex_bin",
+    "BMI",
+    "Waist_Circumference",
+    "Systolic_BP",
+    "Diastolic_BP",
+    "WC_sex_risk",
+    "Age_middle",
+    "Age_senior",
+    "PRS_predicted_z",
+    "prs_group_num"
+  ],
+  "dropped_for_vif": [
+    "Pulse_Pressure",
+    "Age_SBP_interaction",
+    "BMI_WC_ratio"
+  ]
+}

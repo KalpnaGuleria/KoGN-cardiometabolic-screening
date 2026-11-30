@@ -1,0 +1,78 @@
+{
+  "clinical_path": "ICMR_INDIAB_SELECTED_FEATURES.csv",
+  "omics_path": "omics_dataset_prs_scores.xlsx",
+  "artefacts_dir": "artefacts_open",
+  "plots_dir": "plots_open",
+  "test_size": 0.2,
+  "calib_size": 0.25,
+  "seed": 42,
+  "clip_bounds": {
+    "Age": [
+      18.0,
+      90.0
+    ],
+    "BMI": [
+      13.0,
+      60.0
+    ],
+    "Waist_Circumference": [
+      50.0,
+      160.0
+    ],
+    "Systolic_BP": [
+      70.0,
+      250.0
+    ],
+    "Diastolic_BP": [
+      40.0,
+      130.0
+    ]
+  },
+  "gwas_betas_raw": {
+    "Systolic_BP": 0.032,
+    "Diastolic_BP": 0.024,
+    "BMI": 0.048,
+    "Waist_Circumference": 0.014
+  },
+  "gwas_attenuation": 0.8,
+  "gwas_sources": {
+    "Systolic_BP": "Evangelou et al. 2018, Nat Genet (GCST006624)",
+    "Diastolic_BP": "Evangelou et al. 2018, Nat Genet (GCST006624)",
+    "BMI": "Khera et al. 2019, Cell (GCST007759)",
+    "Waist_Circumference": "GWAS Catalog + CARRS Study"
+  },
+  "n_estimators": 500,
+  "max_depth": 4,
+  "learning_rate": 0.03,
+  "subsample": 0.75,
+  "colsample_bytree": 0.75,
+  "min_child_weight": 8,
+  "reg_alpha": 0.5,
+  "reg_lambda": 1.5,
+  "early_stopping_rounds": 40,
+  "cv_folds": 5,
+  "prs_groups": [
+    "very_low",
+    "low",
+    "medium",
+    "high",
+    "very_high"
+  ],
+  "prs_group_nums": {
+    "very_low": 1,
+    "low": 2,
+    "medium": 3,
+    "high": 4,
+    "very_high": 5
+  },
+  "vif_threshold": 10.0,
+  "protected_features": [
+    "Age",
+    "Sex_bin",
+    "BMI",
+    "Waist_Circumference",
+    "Systolic_BP",
+    "Diastolic_BP",
+    "PRS_predicted_z"
+  ]
+}
